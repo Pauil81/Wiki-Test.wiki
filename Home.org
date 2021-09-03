@@ -12,4 +12,4 @@ This is a testing page for future projects.
 
 Ok, so I'll check photografies
 
-[[https://github.com/Pauil81/Wiki-Test/commit/5143d05b44a7ef93d4161804b91c4995f6318576#diff-24784f52a32980e39eb5aabbeb485ad3ea2e9f851105e7fd8a2268c1e327123a]]
+[[https://github.com/Pauil81/Wiki-Test/blob/main/Wiki-Photos/Captura%20(7).png]]
