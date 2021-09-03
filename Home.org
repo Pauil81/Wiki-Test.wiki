@@ -12,3 +12,4 @@ This is a testing page for future projects.
 
 Ok, so I'll check photografies
 
+[[https://github.com/Pauil81/Wiki-Test/blob/main/Captura%20(7).png]]
