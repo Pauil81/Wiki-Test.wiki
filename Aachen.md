@@ -6,6 +6,10 @@ The thing that makes Aachen playable and enjoyable is that you can create Franci
 
 _This header is a stub._
 
+# Economy
+
+**Aachen** has Coal.
+
 # See more
 
 * Enable Fantasy Nations
