@@ -14,4 +14,4 @@ _This header is a stub._
 
 # See more
 
-* Enable Fantasy Nations
+* [Enable Fantasy Nations](https://github.com/Pauil81/Wiki-Test/wiki/Enable-Fantasy-Nations)
