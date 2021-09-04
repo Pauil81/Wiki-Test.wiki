@@ -2,7 +2,7 @@ Welcome to the Great Flavor Mod Wiki!
 
 * Installation Instructions
 
-To get the latest version, click the green button that says "Code" and click "Download ZIP", or click [[https://github.com/JmanThunder/HFM-Expanded/archive/refs/heads/master.zip][here]]
+To get the latest version, click the green button in the code tab that says "Code" and click "Download ZIP", or click [[https://github.com/JmanThunder/HFM-Expanded/archive/refs/heads/master.zip][here]]
 
 1. Go to the mod folder in your Victoria 2 install directory.
 
