@@ -1,3 +1,15 @@
 Welcome to the Great Flavor Mod Wiki!
 
-This page is in development.
+* Submods
+
+GFM has submods for things that stretch out of the GFM normal gameplay
+
+** List of Submods
+
+1. GFM Shattered World: to free all cores in the game.
+
+2. GFM Dynamic Nations: to change names and flags for every nation (more or less).
+
+3. GFM Music Submod: Music of the time to enhance the gameplay.
+
+4. Trade Goods Submod: idk what it does. Suggest me what to put here.
