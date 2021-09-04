@@ -1,4 +1,4 @@
-To create the Abbasid Caliphate, Francia, Iberia, etc, you have to enable Fantasy Nations in your game. To enable it you have to be before 1837, when the settings decision dissapears.
+To create non realist countries (fantasy nations), you have to enable Fantasy Nations in your game. To enable it you have to be before 1837, when the settings decision dissapears.
 
 # How to enable Fantasy Nations
 
