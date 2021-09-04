@@ -1,5 +1,23 @@
 Welcome to the Great Flavor Mod Wiki!
 
+* Installation Instructions
+
+To get the latest version, click the green button that says "Code" and click "Download ZIP", or click here
+
+1. Go to the mod folder in your Victoria 2 install directory.
+
+2. If you got the Steam version on Windows this will look something like C:/Program Files (x86)/Steam/steamapps/common/Victoria 2/mod
+
+3. If you got a non-Steam version on Windows it might be something like C:/Program Files (x86)/Paradox Interactive/Victoria 2/mod
+
+4. Delete the old versions of the mods, if you have any.
+
+5. From the ZIP move everything into the mod folder.
+
+6. Start the game, select the mods you want.
+
+GFM is standalone - you do not need the original HFM to play.
+
 * Submods
 
 GFM has submods for things that stretch out of the GFM normal gameplay
@@ -8,8 +26,8 @@ GFM has submods for things that stretch out of the GFM normal gameplay
 
 1. GFM Shattered World: to free all cores in the game.
 
-2. GFM Dynamic Nations: to change names and flags for every nation (more or less).
+2. GFM Dynamic Nations: to add more flag/naming/colour options for each nation and adds mechanics for this (Eg. Dynamic Dominions). Note: The Large Address Aware Patch is HIGHLY recommended.
 
 3. GFM Music Submod: Music of the time to enhance the gameplay.
 
-4. Trade Goods Submod: idk what it does. Suggest me what to put here.
+4. Trade Goods Submod: to add experimental new RGOs.
