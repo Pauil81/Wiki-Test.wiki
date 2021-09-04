@@ -4,4 +4,4 @@ It is not advisable to do as the player, because the game will end from the coun
 
 # Ingame description
 
-Our position on the North American continent, and our traditional cultural ties to the USA, make it likely that the USA would accept a petition of statehood from us. Doing this means our country will be annexed by the United States
+_Our position on the North American continent, and our traditional cultural ties to the USA, make it likely that the USA would accept a petition of statehood from us. Doing this means our country will be annexed by the United States_
