@@ -1,15 +1,3 @@
-Welcome to the Wiki-Test wiki! 
+Welcome to the Great Flavor Mod Wiki!
 
-This is a testing page for future projects. 
-
-Ok, so I'll check photografies
-
-[[https://github.com/Pauil81/Wiki-Test/blob/main/Wiki-Photos/Captura%20(7).png]]
-
-Why you have to download GFM?
-
-1. It has great graphics
-2. It has great flavor
-3. It's great.
-
-xd
+This page is in development.
