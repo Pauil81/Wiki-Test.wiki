@@ -1,4 +1,4 @@
-**Francia** is a Fantasy Nation, that can be created with [Aachen](https://github.com/Pauil81/Wiki-Test/wiki/Aachen). 
+**Francia** is a Fantasy Nation that can be created with [Aachen](https://github.com/Pauil81/Wiki-Test/wiki/Aachen). 
 
 # Creation
 
