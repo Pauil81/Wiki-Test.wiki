@@ -12,7 +12,7 @@ Countries:
 
 Tutorials:
 
-
+- [Enable Fantasy Nations](https://github.com/Pauil81/Wiki-Test/wiki/Enable-Fantasy-Nations)
 
 ***
 
@@ -33,3 +33,11 @@ Decisions:
 - [The Ionian Islands Question](https://github.com/Pauil81/Wiki-Test/wiki/The-Ionian-Islands-Question)
 
 - [The Scotland Yard](https://github.com/Pauil81/Wiki-Test/wiki/The-Scotland-Yard)
+
+***
+
+Lists:
+
+- [List of Fantasy Nations](https://github.com/Pauil81/Wiki-Test/wiki/List-of-Fantasy-Nations)
+
+***
