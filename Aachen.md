@@ -4,7 +4,7 @@
 
 The thing that makes Aachen playable and enjoyable is that you can create [Francia](https://github.com/Pauil81/Wiki-Test/wiki/Francia) with it - if you have fantasy nations enabled.
 
-_This header is a stub._
+The only path that Aachen can take is the Frankish one, which is [here](https://github.com/Pauil81/Wiki-Test/wiki/Francia).
 
 # Economy
 
