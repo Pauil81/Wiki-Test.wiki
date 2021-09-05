@@ -10,7 +10,7 @@ It is displayed if:
 
 * It's past 1844.
 
-2. You have to play with England or the UK, as said earlier in the article.
+2. You are playing with England or the UK, as said earlier in the article.
 
 3. You haven't Built the Bigben earlier.
 
