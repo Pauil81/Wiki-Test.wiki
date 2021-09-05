@@ -2,6 +2,20 @@ Categories:
 
 ***
 
+Countries:
+
+- [Aachen](https://github.com/Pauil81/Wiki-Test/wiki/Aachen)
+
+- [Francia](https://github.com/Pauil81/Wiki-Test/wiki/Francia)
+
+***
+
+Tutorials:
+
+
+
+***
+
 Decisions:
 
 - [Apply for Statehood](https://github.com/Pauil81/Wiki-Test/wiki/Apply-for-Statehood)
@@ -19,13 +33,3 @@ Decisions:
 - [The Ionian Islands Question](https://github.com/Pauil81/Wiki-Test/wiki/The-Ionian-Islands-Question)
 
 - [The Scotland Yard](https://github.com/Pauil81/Wiki-Test/wiki/The-Scotland-Yard)
-
-***
-
-Countries:
-
-- [Aachen](https://github.com/Pauil81/Wiki-Test/wiki/Aachen)
-
-- [Francia](https://github.com/Pauil81/Wiki-Test/wiki/Francia)
-
-***
