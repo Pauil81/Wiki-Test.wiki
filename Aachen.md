@@ -1,16 +1,14 @@
 **Aachen** is a releasable country in Prussia, bordering Limburg in the north, Prussia in the West, Belgium and Prussia in the South and Belgium in the East.
 
-[[Aachen flag|Aachen's flag]]
-
 # Gameplay
 
-The thing that makes Aachen playable and enjoyable is that you can create Francia with it - if you have fantasy nations enabled -.
+The thing that makes Aachen playable and enjoyable is that you can create [Francia](https://github.com/Pauil81/Wiki-Test/wiki/Francia) with it - if you have fantasy nations enabled -.
 
 _This header is a stub._
 
 # Economy
 
-**Aachen** has coal.
+**Aachen** has coal. That makes easy to build glass or cement factories to employ your people and recover your economy when the stocks crash.
 
 # See more
 
