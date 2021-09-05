@@ -2,7 +2,7 @@
 
 # Gameplay
 
-The thing that makes Aachen playable and enjoyable is that you can create [Francia](https://github.com/Pauil81/Wiki-Test/wiki/Francia) with it - if you have fantasy nations enabled -.
+The thing that makes Aachen playable and enjoyable is that you can create [Francia](https://github.com/Pauil81/Wiki-Test/wiki/Francia) with it - if you have fantasy nations enabled.
 
 _This header is a stub._
 
